@@ -1,0 +1,1 @@
+import{_ as a,c as s,w as e,i as t,o as d,a as n,b as o,d as f}from"./index-C_kEyvw1.js";const r=a({},[["render",function(a,r){const c=o,l=t;return d(),s(l,{class:"page"},{default:e(()=>[n(c,null,{default:e(()=>[f("宠物急救与寻宠协同平台")]),_:1})]),_:1})}],["__scopeId","data-v-d68ff944"]]);export{r as default};
